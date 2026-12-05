@@ -1,0 +1,39 @@
+{
+  "source": "okx",
+  "btc": {
+    "oi_okx_usd": 1365935270.3047848,
+    "oi_okx_coin": 32838.69260000011,
+    "oi_okx_contracts": 3283869.2600000114,
+    "oi_okx_ts": "1796475792689",
+    "long_short_ratio_okx": 2.6,
+    "ls_ts_okx": "1796472000000",
+    "long_short_ratio": 2.6,
+    "oi_venues": [
+      "okx"
+    ],
+    "ok": true,
+    "as_of": "1796475792689"
+  },
+  "eth": {
+    "oi_okx_usd": 866244078.9015315,
+    "oi_okx_coin": 679625.6670000011,
+    "oi_okx_contracts": 6796256.670000011,
+    "oi_okx_ts": "1796475792999",
+    "long_short_ratio_okx": 4.11,
+    "ls_ts_okx": "1796472000000",
+    "long_short_ratio": 4.11,
+    "oi_venues": [
+      "okx"
+    ],
+    "ok": true,
+    "as_of": "1796475792999"
+  },
+  "ok_count": 2,
+  "ok": true,
+  "collected_at": "2026-12-05T22:03:13+09:00",
+  "schema_version": "v0",
+  "diagnostics": {
+    "ok_count": 2,
+    "used_prev_snapshot": false
+  }
+}
