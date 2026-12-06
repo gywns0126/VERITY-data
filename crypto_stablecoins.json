@@ -1,0 +1,133 @@
+{
+  "ok": true,
+  "ok_count": 2,
+  "total": 2,
+  "total_supply_usd": 241554971376.83344,
+  "usdt": {
+    "ok": true,
+    "total_supply_usd": 172677980107.18066,
+    "by_chain": [
+      {
+        "chain": "TRON",
+        "supply": 94205844856.30351
+      },
+      {
+        "chain": "ETH",
+        "supply": 80281676136.94473
+      },
+      {
+        "chain": "SOL",
+        "supply": 3839918685.306169
+      },
+      {
+        "chain": "TON",
+        "supply": 1429976002.51
+      },
+      {
+        "chain": "OMNI",
+        "supply": 887961971.795665
+      },
+      {
+        "chain": "AVA",
+        "supply": 847205574.047338
+      },
+      {
+        "chain": "APTOS",
+        "supply": 629832921.984195
+      },
+      {
+        "chain": "NEAR",
+        "supply": 525944120.793709
+      },
+      {
+        "chain": "CELO",
+        "supply": 470000001.0
+      },
+      {
+        "chain": "KAIA",
+        "supply": 249900001.0
+      },
+      {
+        "chain": "COSMOS",
+        "supply": 159997865.17
+      },
+      {
+        "chain": "TEZOS",
+        "supply": 141000001.0
+      }
+    ],
+    "chain_count": 18,
+    "total_assets_usd": 178144928859.4462,
+    "total_liabilities_usd": 172677980107.18066,
+    "chain_sum_usd": 183940397747.7624,
+    "as_of": null,
+    "source": "Tether (tether.to)"
+  },
+  "usdc": {
+    "ok": true,
+    "total_supply_usd": 68876991269.65279,
+    "by_chain": [
+      {
+        "chain": "ETH",
+        "supply": 45824713298.270424
+      },
+      {
+        "chain": "SOL",
+        "supply": 6092694587.803281
+      },
+      {
+        "chain": "HYPEREVM",
+        "supply": 5656982491.492708
+      },
+      {
+        "chain": "BASE",
+        "supply": 4188021351.932034
+      },
+      {
+        "chain": "ARB",
+        "supply": 2172221853.133851
+      },
+      {
+        "chain": "ARC",
+        "supply": 1816478088.791411
+      },
+      {
+        "chain": "POLY",
+        "supply": 537020688.722957
+      },
+      {
+        "chain": "SUI",
+        "supply": 386787678.456333
+      },
+      {
+        "chain": "XLM",
+        "supply": 360765204.0308097
+      },
+      {
+        "chain": "AVAX",
+        "supply": 295070669.81348
+      },
+      {
+        "chain": "APTOS",
+        "supply": 284001707.966746
+      },
+      {
+        "chain": "MONAD",
+        "supply": 169727223.926749
+      }
+    ],
+    "chain_count": 39,
+    "as_of": "2026-12-06T17:32:01.715Z",
+    "source": "Circle (circle.com)"
+  },
+  "sources": [
+    "Tether (tether.to)",
+    "Circle (circle.com)"
+  ],
+  "collected_at": "2026-12-07T02:33:02+09:00",
+  "schema_version": "v0",
+  "diagnostics": {
+    "ok_count": 2,
+    "used_prev_snapshot": false
+  }
+}
