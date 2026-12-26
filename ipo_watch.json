@@ -1,0 +1,850 @@
+{
+  "updated_at": "2026-12-21T11:32:39.171992+09:00",
+  "source": "DART OpenAPI list.json (C001 증권신고서/지분증권, corp_cls=E)",
+  "search_window_days": 88,
+  "disclaimer": "watch list (후보 신호, 가설 N=0). 추천 아님 — 상장 전은 가격 데이터가 없어 검증 trail 미적용. 상장 후 funnel 편입 시점부터 검증 시작.",
+  "raw_c001_count": 312,
+  "count": 18,
+  "watch": [
+    {
+      "corp_name": "피지티",
+      "corp_code": "01013612",
+      "rcept_no": "20261216000283",
+      "rcept_dt": "20261216",
+      "report_nm": "[기재정정]증권신고서(지분증권)",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000283",
+      "stage": "정정",
+      "offering": {
+        "shares": 1400000,
+        "price_planned": 18000,
+        "payment_date": "2026.12.22",
+        "subscribe_start": "2026.12.17",
+        "subscribe_end": "2026.12.18"
+      },
+      "doc_financials": {
+        "available": true,
+        "unit": "원",
+        "periods": [
+          "제16 기 3분기 (2026.09.30)",
+          "제 15 기 (2025.12.31)",
+          "제 14 기 (2024.12.31)",
+          "제 13 기 (2023.12.31)"
+        ],
+        "revenue": [
+          47461446342,
+          40140862802,
+          46568271958,
+          40634523104
+        ],
+        "operating_income": [
+          -924384276,
+          -5577399913,
+          -4398569980,
+          210687551
+        ],
+        "net_income": [
+          8151798835,
+          -69722411914,
+          -6411461824,
+          -1397059406
+        ]
+      },
+      "doc_parse_error": null,
+      "financials": {
+        "available": false,
+        "reason": "정기공시 미제출(상장 전) 또는 재무 데이터 없음"
+      },
+      "profile": {
+        "available": true,
+        "induty_code": "2049",
+        "sector_ko": "소재",
+        "est_dt": "20110601",
+        "ceo_nm": "한성호",
+        "region": "경상북도 포항시",
+        "hm_url": "www.pgtchem.com"
+      }
+    },
+    {
+      "corp_name": "씨아이에스케미칼",
+      "corp_code": "01077540",
+      "rcept_no": "20261216000154",
+      "rcept_dt": "20261216",
+      "report_nm": "[기재정정]증권신고서(지분증권)",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000154",
+      "stage": "정정",
+      "offering": {
+        "shares": 4000000,
+        "price_planned": 5000,
+        "total_planned": 20000000000,
+        "payment_date": "2027.01.26",
+        "subscribe_start": "2027.01.21",
+        "subscribe_end": "2027.01.22"
+      },
+      "doc_financials": {
+        "available": true,
+        "unit": "백만원",
+        "periods": [
+          "2023년(제24기)",
+          "2024년(제25기)",
+          "2025년(제26기)",
+          "2026년 3분기 말(제27기 3분기 말)"
+        ],
+        "revenue": [
+          83170,
+          87767,
+          111745,
+          111672
+        ],
+        "operating_income": [
+          11892,
+          2988,
+          4681,
+          14711
+        ],
+        "net_income": [
+          16774,
+          -1853,
+          1635,
+          14485
+        ]
+      },
+      "doc_parse_error": null,
+      "financials": {
+        "available": false,
+        "reason": "정기공시 미제출(상장 전) 또는 재무 데이터 없음"
+      },
+      "profile": {
+        "available": true,
+        "induty_code": "24212",
+        "sector_ko": "소재",
+        "est_dt": "20120508",
+        "ceo_nm": "이성오",
+        "region": "광주광역시 광산구",
+        "hm_url": "www.cisk.co.kr"
+      }
+    },
+    {
+      "corp_name": "제이앤티지",
+      "corp_code": "01403198",
+      "rcept_no": "20261215000498",
+      "rcept_dt": "20261215",
+      "report_nm": "[첨부추가]증권신고서(지분증권)",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000498",
+      "stage": "최초",
+      "offering": {
+        "shares": 3860000,
+        "price_planned": 21000,
+        "total_planned": 81060000000,
+        "payment_date": "2027.01.18",
+        "subscribe_start": "2027.01.13",
+        "subscribe_end": "2027.01.14"
+      },
+      "doc_financials": {
+        "available": false
+      },
+      "doc_parse_error": null,
+      "financials": {
+        "available": false,
+        "reason": "정기공시 미제출(상장 전) 또는 재무 데이터 없음"
+      },
+      "profile": {
+        "available": true,
+        "induty_code": "30399",
+        "sector_ko": "경기소비재",
+        "est_dt": "20110111",
+        "ceo_nm": "이은숙,장재원",
+        "region": "경기도 화성시",
+        "hm_url": "www.thejntg.com"
+      }
+    },
+    {
+      "corp_name": "태석광학",
+      "corp_code": "01912128",
+      "rcept_no": "20261215000440",
+      "rcept_dt": "20261215",
+      "report_nm": "[첨부정정]증권신고서(지분증권)",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000287",
+      "stage": "정정",
+      "offering": {
+        "shares": 2478000,
+        "price_planned": 17500,
+        "total_planned": 43365000000,
+        "subscribe_start": "2027.01.18",
+        "subscribe_end": "2027.01.19",
+        "payment_date": "2027.01.21"
+      },
+      "doc_financials": {
+        "available": true,
+        "unit": "백만원",
+        "periods": [
+          "제10기(2024년)",
+          "제11기(2025년)"
+        ],
+        "revenue": [
+          -1864,
+          79804
+        ],
+        "operating_income": [
+          123,
+          14921
+        ],
+        "net_income": [
+          1835,
+          4721
+        ]
+      },
+      "doc_parse_error": null,
+      "financials": {
+        "available": false,
+        "reason": "정기공시 미제출(상장 전) 또는 재무 데이터 없음"
+      },
+      "profile": {
+        "available": true,
+        "induty_code": "27195",
+        "sector_ko": "헬스케어",
+        "est_dt": "20151105",
+        "ceo_nm": "권명석",
+        "region": "서울특별시 강서구",
+        "hm_url": "www.taeseokoptical.com/"
+      }
+    },
+    {
+      "corp_name": "엠디에스코리아",
+      "corp_code": "00566418",
+      "rcept_no": "20261211000512",
+      "rcept_dt": "20261211",
+      "report_nm": "[발행조건확정]증권신고서(지분증권)",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000512",
+      "stage": "확정",
+      "offering": {
+        "shares": 2250000,
+        "price_planned": 9500,
+        "total_planned": 21375000000,
+        "payment_date": "2026.12.17",
+        "subscribe_start": "2026.12.14",
+        "subscribe_end": "2026.12.15"
+      },
+      "doc_financials": {
+        "available": false
+      },
+      "doc_parse_error": null,
+      "financials": {
+        "available": false,
+        "reason": "정기공시 미제출(상장 전) 또는 재무 데이터 없음"
+      },
+      "profile": {
+        "available": true,
+        "induty_code": "10899",
+        "sector_ko": "필수소비재",
+        "est_dt": "19970331",
+        "ceo_nm": "문동준",
+        "region": "경기도 파주시",
+        "hm_url": "mdskorea.co.kr"
+      }
+    },
+    {
+      "corp_name": "제논",
+      "corp_code": "01950720",
+      "rcept_no": "20261211000401",
+      "rcept_dt": "20261211",
+      "report_nm": "[발행조건확정]증권신고서(지분증권)",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000401",
+      "stage": "확정",
+      "offering": {
+        "shares": 2200000,
+        "price_planned": 9700,
+        "total_planned": 21340000000,
+        "payment_date": "2026.12.17",
+        "subscribe_start": "2026.12.14",
+        "subscribe_end": "2026.12.15"
+      },
+      "doc_financials": {
+        "available": false
+      },
+      "doc_parse_error": null,
+      "financials": {
+        "available": false,
+        "reason": "정기공시 미제출(상장 전) 또는 재무 데이터 없음"
+      },
+      "profile": {
+        "available": true,
+        "induty_code": "6202",
+        "sector_ko": "IT·기술",
+        "est_dt": "20171129",
+        "ceo_nm": "고석태",
+        "region": "서울특별시 강남구",
+        "hm_url": "genon.ai/"
+      }
+    },
+    {
+      "corp_name": "데스틴파워",
+      "corp_code": "01135039",
+      "rcept_no": "20261210000521",
+      "rcept_dt": "20261210",
+      "report_nm": "[발행조건확정]증권신고서(지분증권)",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000521",
+      "stage": "확정",
+      "offering": {
+        "shares": 2200000,
+        "price_planned": 8000,
+        "total_planned": 17600000000,
+        "payment_date": "2026.12.16",
+        "subscribe_start": "2026.12.11",
+        "subscribe_end": "2026.12.11"
+      },
+      "doc_financials": {
+        "available": false
+      },
+      "doc_parse_error": null,
+      "financials": {
+        "available": false,
+        "reason": "정기공시 미제출(상장 전) 또는 재무 데이터 없음"
+      },
+      "profile": {
+        "available": true,
+        "induty_code": "2811",
+        "sector_ko": "산업재",
+        "est_dt": "20120801",
+        "ceo_nm": "오성진",
+        "region": "경기도 성남시",
+        "hm_url": "www.destinpower.com"
+      }
+    },
+    {
+      "corp_name": "이나인페이",
+      "corp_code": "01044092",
+      "rcept_no": "20261208000242",
+      "rcept_dt": "20261208",
+      "report_nm": "[기재정정]증권신고서(지분증권)",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000242",
+      "stage": "정정",
+      "offering": {
+        "shares": 6400000,
+        "price_planned": 7500,
+        "total_planned": 48000000000,
+        "payment_date": "2026.12.21",
+        "subscribe_start": "2026.12.16",
+        "subscribe_end": "2026.12.16"
+      },
+      "doc_financials": {
+        "available": false
+      },
+      "doc_parse_error": null,
+      "financials": {
+        "available": false,
+        "reason": "정기공시 미제출(상장 전) 또는 재무 데이터 없음"
+      },
+      "profile": {
+        "available": true,
+        "induty_code": "66199",
+        "sector_ko": "금융",
+        "est_dt": "20070801",
+        "ceo_nm": "전혁구",
+        "region": "서울특별시 관악구",
+        "hm_url": null
+      }
+    },
+    {
+      "corp_name": "범한메카텍",
+      "corp_code": "01182790",
+      "rcept_no": "20261207000209",
+      "rcept_dt": "20261207",
+      "report_nm": "[기재정정]증권신고서(지분증권)",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000209",
+      "stage": "정정",
+      "offering": {
+        "shares": 8700000,
+        "price_planned": 22800,
+        "total_planned": 198360000000,
+        "payment_date": "2026.12.22",
+        "subscribe_start": "2026.12.17",
+        "subscribe_end": "2026.12.18"
+      },
+      "doc_financials": {
+        "available": true,
+        "unit": "백만원",
+        "periods": [
+          "2026년 3분기(제11기 3분기)",
+          "2025년(제10기)",
+          "2024년(제9기)",
+          "2023년(제8기)"
+        ],
+        "revenue": [
+          380791,
+          415109,
+          550202,
+          414492
+        ],
+        "operating_income": [
+          64551,
+          13693,
+          53840,
+          29378
+        ],
+        "net_income": [
+          24326,
+          -14978,
+          30396,
+          13383
+        ]
+      },
+      "doc_parse_error": null,
+      "financials": {
+        "available": false,
+        "reason": "정기공시 미제출(상장 전) 또는 재무 데이터 없음"
+      },
+      "profile": {
+        "available": true,
+        "induty_code": "2512",
+        "sector_ko": "산업재",
+        "est_dt": "20160602",
+        "ceo_nm": "김성수",
+        "region": "경상남도 창원시",
+        "hm_url": "www.bumhanmecatec.com/"
+      }
+    },
+    {
+      "corp_name": "마더스제약",
+      "corp_code": "01136597",
+      "rcept_no": "20261125000378",
+      "rcept_dt": "20261125",
+      "report_nm": "[기재정정]증권신고서(지분증권)",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000378",
+      "stage": "정정",
+      "offering": {
+        "shares": 2400000,
+        "price_planned": 11000,
+        "total_planned": 26400000000,
+        "payment_date": "2026.12.11",
+        "subscribe_start": "2026.12.08",
+        "subscribe_end": "2026.12.09"
+      },
+      "doc_financials": {
+        "available": true,
+        "unit": "백만원",
+        "periods": [
+          "제16기 3분기 (2026년 3분기말)",
+          "제15기 (2025년말)",
+          "제14기 (2024년말)"
+        ],
+        "revenue": [
+          195967,
+          228830,
+          192712
+        ],
+        "operating_income": [
+          19746,
+          13689,
+          8724
+        ],
+        "net_income": [
+          18797,
+          11204,
+          7637
+        ]
+      },
+      "doc_parse_error": null,
+      "financials": {
+        "available": true,
+        "bsns_year": "2025",
+        "total_assets": 162592615605,
+        "total_liabilities": 105199059378,
+        "equity": 57393556227,
+        "debt_ratio_pct": 183.29
+      },
+      "profile": {
+        "available": true,
+        "induty_code": "21212",
+        "sector_ko": "헬스케어",
+        "est_dt": "20110720",
+        "ceo_nm": "김 좌 진",
+        "region": "서울특별시 동작구",
+        "hm_url": null
+      }
+    },
+    {
+      "corp_name": "KTE",
+      "corp_code": "00208709",
+      "rcept_no": "20261112000690",
+      "rcept_dt": "20261112",
+      "report_nm": "[기재정정]증권신고서(지분증권)",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000690",
+      "stage": "정정",
+      "offering": {
+        "shares": 2816000,
+        "price_planned": 19000,
+        "total_planned": 53504000000,
+        "payment_date": "2026.12.17",
+        "subscribe_start": "2026.12.14",
+        "subscribe_end": "2026.12.15"
+      },
+      "doc_financials": {
+        "available": true,
+        "unit": "백만원",
+        "periods": [
+          "2023년(제45기)",
+          "2024년(제46기)",
+          "2025년(제47기)",
+          "2026년 반기(제48기 반기)"
+        ],
+        "revenue": [
+          139688,
+          164213,
+          173901,
+          82935
+        ],
+        "operating_income": [
+          8137,
+          17576,
+          17917,
+          7758
+        ],
+        "net_income": [
+          7757,
+          16666,
+          14243,
+          8261
+        ]
+      },
+      "doc_parse_error": null,
+      "financials": {
+        "available": false,
+        "reason": "정기공시 미제출(상장 전) 또는 재무 데이터 없음"
+      },
+      "profile": {
+        "available": true,
+        "induty_code": "28123",
+        "sector_ko": "산업재",
+        "est_dt": "19790525",
+        "ceo_nm": "구자영,구본승",
+        "region": "부산광역시 강서구",
+        "hm_url": "www.kt-eletric.co.kr"
+      }
+    },
+    {
+      "corp_name": "아델",
+      "corp_code": "01938746",
+      "rcept_no": "20261111000327",
+      "rcept_dt": "20261111",
+      "report_nm": "[기재정정]증권신고서(지분증권)",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000327",
+      "stage": "정정",
+      "offering": {
+        "shares": 2170000,
+        "price_planned": 18000,
+        "total_planned": 39060000000,
+        "payment_date": "2026.11.26",
+        "subscribe_start": "2026.11.23",
+        "subscribe_end": "2026.11.24"
+      },
+      "doc_financials": {
+        "available": true,
+        "unit": "천원",
+        "periods": [
+          "2023연도(제8기)",
+          "2024연도(제9기)",
+          "2025연도(제10기)",
+          "2026연도 반기(제11기)"
+        ],
+        "revenue": [
+          null,
+          null,
+          62057363,
+          null
+        ],
+        "operating_income": [
+          -3577139,
+          -4683184,
+          49418671,
+          -4645722
+        ],
+        "net_income": []
+      },
+      "doc_parse_error": null,
+      "financials": {
+        "available": false,
+        "reason": "정기공시 미제출(상장 전) 또는 재무 데이터 없음"
+      },
+      "profile": {
+        "available": true,
+        "induty_code": "70113",
+        "sector_ko": "헬스케어",
+        "est_dt": "20161110",
+        "ceo_nm": "윤승용",
+        "region": "서울특별시 송파구",
+        "hm_url": null
+      }
+    },
+    {
+      "corp_name": "이노보테라퓨틱스",
+      "corp_code": "01783687",
+      "rcept_no": "20261109000160",
+      "rcept_dt": "20261109",
+      "report_nm": "[기재정정]증권신고서(지분증권)",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109000160",
+      "stage": "정정",
+      "offering": {
+        "shares": 2200000,
+        "price_planned": 20000,
+        "total_planned": 44000000000,
+        "payment_date": "2026.12.10",
+        "subscribe_start": "2026.12.07",
+        "subscribe_end": "2026.12.07"
+      },
+      "doc_financials": {
+        "available": false
+      },
+      "doc_parse_error": null,
+      "financials": {
+        "available": false,
+        "reason": "정기공시 미제출(상장 전) 또는 재무 데이터 없음"
+      },
+      "profile": {
+        "available": true,
+        "induty_code": "70113",
+        "sector_ko": "헬스케어",
+        "est_dt": "20190318",
+        "ceo_nm": "박희동",
+        "region": "서울특별시 마포구",
+        "hm_url": "innovothera.co.kr"
+      }
+    },
+    {
+      "corp_name": "에스에프씨",
+      "corp_code": "00299109",
+      "rcept_no": "20261104000099",
+      "rcept_dt": "20261104",
+      "report_nm": "[기재정정]증권신고서(지분증권)",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261104000099",
+      "stage": "정정",
+      "offering": {
+        "shares": 5000000,
+        "price_planned": 31600,
+        "total_planned": 158000000000,
+        "payment_date": "2026.11.23",
+        "subscribe_start": "2026.11.18",
+        "subscribe_end": "2026.11.19"
+      },
+      "doc_financials": {
+        "available": true,
+        "unit": "원",
+        "periods": [
+          "주석",
+          "제28기 1분기",
+          "제27기 1분기 (검토받지 아니한 재무제표)"
+        ],
+        "revenue": [
+          1927,
+          47798716551,
+          36989645549
+        ],
+        "operating_income": [
+          null,
+          11082643290,
+          5323118140
+        ],
+        "net_income": [
+          null,
+          10391827749,
+          5600028124
+        ]
+      },
+      "doc_parse_error": null,
+      "financials": {
+        "available": false,
+        "reason": "정기공시 미제출(상장 전) 또는 재무 데이터 없음"
+      },
+      "profile": {
+        "available": true,
+        "induty_code": "20499",
+        "sector_ko": "소재",
+        "est_dt": "20000421",
+        "ceo_nm": "김용관",
+        "region": "충청북도 청원군",
+        "hm_url": "www.sfc-dye.com"
+      }
+    },
+    {
+      "corp_name": "씨앤엠",
+      "corp_code": "00618173",
+      "rcept_no": "20261103000363",
+      "rcept_dt": "20261103",
+      "report_nm": "[기재정정]증권신고서(지분증권)",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103000363",
+      "stage": "정정",
+      "offering": {
+        "shares": 2950000,
+        "price_planned": 10000,
+        "total_planned": 29500000000,
+        "payment_date": "2026.11.17",
+        "subscribe_start": "2026.11.12",
+        "subscribe_end": "2026.11.12"
+      },
+      "doc_financials": {
+        "available": true,
+        "unit": "원",
+        "periods": [
+          "2026년 반기 (제21기 반기)",
+          "2025년 (제20기)",
+          "2024년 (제19기)",
+          "2023년 (제18기)"
+        ],
+        "revenue": [
+          145031217381,
+          238488924098,
+          219396809250,
+          240499301714
+        ],
+        "operating_income": [
+          11445399894,
+          21327288043,
+          13465218046,
+          10486932895
+        ],
+        "net_income": [
+          9495214347,
+          19868553768,
+          13008291532,
+          8948189639
+        ]
+      },
+      "doc_parse_error": null,
+      "financials": {
+        "available": false,
+        "reason": "정기공시 미제출(상장 전) 또는 재무 데이터 없음"
+      },
+      "profile": {
+        "available": true,
+        "induty_code": "28111",
+        "sector_ko": "산업재",
+        "est_dt": "20060818",
+        "ceo_nm": "김형가",
+        "region": "경상남도 김해시",
+        "hm_url": "www.cnmmotor.com"
+      }
+    },
+    {
+      "corp_name": "에이엔에이치스트럭쳐",
+      "corp_code": "01366675",
+      "rcept_no": "20261103000106",
+      "rcept_dt": "20261103",
+      "report_nm": "[기재정정]증권신고서(지분증권)",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103000106",
+      "stage": "정정",
+      "offering": {
+        "shares": 2100000,
+        "price_planned": 11200,
+        "total_planned": 23520000000,
+        "payment_date": "2026.12.02",
+        "subscribe_start": "2026.11.27",
+        "subscribe_end": "2026.11.30"
+      },
+      "doc_financials": {
+        "available": false
+      },
+      "doc_parse_error": null,
+      "financials": {
+        "available": false,
+        "reason": "정기공시 미제출(상장 전) 또는 재무 데이터 없음"
+      },
+      "profile": {
+        "available": true,
+        "induty_code": "72129",
+        "sector_ko": "산업재",
+        "est_dt": "20131205",
+        "ceo_nm": "안현수",
+        "region": "경상남도 진주시",
+        "hm_url": "www.anhstructure.com"
+      }
+    },
+    {
+      "corp_name": "케이엠에프",
+      "corp_code": "01880139",
+      "rcept_no": "20261027000388",
+      "rcept_dt": "20261027",
+      "report_nm": "[기재정정]증권신고서(지분증권)",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027000388",
+      "stage": "정정",
+      "offering": {
+        "shares": 2000000,
+        "price_planned": 15000,
+        "total_planned": 30000000000,
+        "payment_date": "2026.11.27",
+        "subscribe_start": "2026.11.24",
+        "subscribe_end": "2026.11.25"
+      },
+      "doc_financials": {
+        "available": false
+      },
+      "doc_parse_error": null,
+      "financials": {
+        "available": false,
+        "reason": "정기공시 미제출(상장 전) 또는 재무 데이터 없음"
+      },
+      "profile": {
+        "available": true,
+        "induty_code": "108",
+        "sector_ko": "필수소비재",
+        "est_dt": "20020807",
+        "ceo_nm": "정용진",
+        "region": "대구광역시 동구",
+        "hm_url": null
+      }
+    },
+    {
+      "corp_name": "SimwonAmericaCorp.",
+      "corp_code": "02038432",
+      "rcept_no": "20261012000149",
+      "rcept_dt": "20261012",
+      "report_nm": "증권신고서(지분증권)",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261012000149",
+      "stage": "최초",
+      "offering": {
+        "shares": 1500000,
+        "price_planned": 26784,
+        "total_planned": 50000000,
+        "payment_date": "2026.11.09",
+        "subscribe_start": "2026.11.05",
+        "subscribe_end": "2026.11.05"
+      },
+      "doc_financials": {
+        "available": true,
+        "unit": "미상",
+        "periods": [
+          "제10기(2025.07.01 ~2026.06.30)",
+          "제9기(2024.07.01 ~2025.06.30)",
+          "제8기(2023.07.01 ~2024.06.30)"
+        ],
+        "revenue": [
+          323854938,
+          373257752,
+          413132675
+        ],
+        "operating_income": [
+          19041255,
+          13532100,
+          18352886
+        ],
+        "net_income": [
+          21058315,
+          14102942,
+          18314901
+        ]
+      },
+      "doc_parse_error": null,
+      "financials": {
+        "available": false,
+        "reason": "정기공시 미제출(상장 전) 또는 재무 데이터 없음"
+      },
+      "profile": {
+        "available": true,
+        "induty_code": "303",
+        "sector_ko": "경기소비재",
+        "est_dt": "20160628",
+        "ceo_nm": "박영석",
+        "region": "400 D'Arcy",
+        "hm_url": null
+      }
+    }
+  ]
+}

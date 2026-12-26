@@ -1,0 +1,553 @@
+{
+  "ok": true,
+  "source": "snapshot",
+  "endpoint": "https://hub.snapshot.org/graphql",
+  "state_filter": "active",
+  "count": 25,
+  "proposals": [
+    {
+      "id": "0xe894b5f35717a8486f0368d232af711b1dbe266de192e3b246794182217fd3e5",
+      "title": "Do you support Starknet L1's approach to consensus and finality?",
+      "space_id": "starknet.eth",
+      "space_name": "Starknet",
+      "state": "active",
+      "start": 1797953722,
+      "end": 1798558522,
+      "scores_total": 615768174.4894913,
+      "votes": 98,
+      "choices": [
+        "For",
+        "Against",
+        "Abstain"
+      ],
+      "scores": [
+        560123075.4691275,
+        34521228.38689473,
+        21123870.633469086
+      ],
+      "link": "https://snapshot.org/#/starknet.eth/proposal/0xe894b5f35717a8486f0368d232af711b1dbe266de192e3b246794182217fd3e5"
+    },
+    {
+      "id": "0xee13e0f5a63742d4970c4bfecb3ff5dec81da312ae07b6f08357f10c6fcf2b9d",
+      "title": "[HGP-92] Open Source Hummingbot V3",
+      "space_id": "hbot.eth",
+      "space_name": "Hummingbot",
+      "state": "active",
+      "start": 1798151215,
+      "end": 1798410415,
+      "scores_total": 73805881.08416517,
+      "votes": 3,
+      "choices": [
+        "For",
+        "Against",
+        "Abstain"
+      ],
+      "scores": [
+        73805881.08416517,
+        0,
+        0
+      ],
+      "link": "https://snapshot.org/#/hbot.eth/proposal/0xee13e0f5a63742d4970c4bfecb3ff5dec81da312ae07b6f08357f10c6fcf2b9d"
+    },
+    {
+      "id": "0x4ba0d0a4e66ad4656e998e566d92fe2d6f22399b8332fe2decb9986f0fdcaae3",
+      "title": "Unlock Distribution Framework (Continuation of FIP-2)",
+      "space_id": "ffgov.eth",
+      "space_name": "Falcon Finance",
+      "state": "active",
+      "start": 1798237564,
+      "end": 1798410364,
+      "scores_total": 55000000,
+      "votes": 3,
+      "choices": [
+        "For",
+        "Against",
+        "Abstain"
+      ],
+      "scores": [
+        55000000,
+        0,
+        0
+      ],
+      "link": "https://snapshot.org/#/ffgov.eth/proposal/0x4ba0d0a4e66ad4656e998e566d92fe2d6f22399b8332fe2decb9986f0fdcaae3"
+    },
+    {
+      "id": "0x9eb0ac9e3f80b1e9827f9a46698cc04e04fc4fa0bbf0497da9f1f4f3a649f56d",
+      "title": "Take your share or stay with Hegic",
+      "space_id": "hegicholders.eth",
+      "space_name": "HEGIC Holders",
+      "state": "active",
+      "start": 1798158524,
+      "end": 1800750524,
+      "scores_total": 31089445.976620965,
+      "votes": 4,
+      "choices": [
+        "Exit and take my share",
+        "Stay, but approve the exit",
+        "Stay and reject the exit"
+      ],
+      "scores": [
+        31089445.976620965,
+        0,
+        0
+      ],
+      "link": "https://snapshot.org/#/hegicholders.eth/proposal/0x9eb0ac9e3f80b1e9827f9a46698cc04e04fc4fa0bbf0497da9f1f4f3a649f56d"
+    },
+    {
+      "id": "0xfa8bebe092eec66a572e400df4c65740bfeec99ca8a99e89fdaabbee405747e1",
+      "title": "[1IP-110] Fund OpenZeppelin Security Audits for 2027",
+      "space_id": "1inch.eth",
+      "space_name": "1inch Network",
+      "state": "active",
+      "start": 1797888799,
+      "end": 1798320799,
+      "scores_total": 16729074.036507849,
+      "votes": 19,
+      "choices": [
+        "Yes",
+        "No",
+        "Abstain"
+      ],
+      "scores": [
+        16729074.036507849,
+        0,
+        0
+      ],
+      "link": "https://snapshot.org/#/1inch.eth/proposal/0xfa8bebe092eec66a572e400df4c65740bfeec99ca8a99e89fdaabbee405747e1"
+    },
+    {
+      "id": "0x0ea0450bf7d5a9ed3a8b16de6a11847325ad6e4c9d2f1ea82a3a1d14958b16f3",
+      "title": "**[POLL] Aavegotchi Stewardship Team Election - December 2026 - [RESUBMISSION]**",
+      "space_id": "aavegotchi-dao.eth",
+      "space_name": "Aavegotchi",
+      "state": "active",
+      "start": 1797546900,
+      "end": 1799883300,
+      "scores_total": 2216265.164183977,
+      "votes": 56,
+      "choices": [
+        "Gotchi Battler Team",
+        "Alpha Gotchi Civil Stewardship",
+        "Gotchigaang Ecosystem Stewards"
+      ],
+      "scores": [
+        1781439.9518388254,
+        285473.1688687096,
+        149352.04347644182
+      ],
+      "link": "https://snapshot.org/#/aavegotchi-dao.eth/proposal/0x0ea0450bf7d5a9ed3a8b16de6a11847325ad6e4c9d2f1ea82a3a1d14958b16f3"
+    },
+    {
+      "id": "0x1e255e7a628a58fc0c46b914eb0efde9fd9384abcb9689d1426c28c0fb90c1e4",
+      "title": "[SEP 57] Add Webacy to the Safenet Aegis Sentinel set",
+      "space_id": "safe.eth",
+      "space_name": "SafeDAO",
+      "state": "active",
+      "start": 1798096751,
+      "end": 1799133551,
+      "scores_total": 2025822.659231229,
+      "votes": 5,
+      "choices": [
+        "Accept",
+        "Abstain",
+        "Make No Changes"
+      ],
+      "scores": [
+        2025822.659231229,
+        0,
+        0
+      ],
+      "link": "https://snapshot.org/#/safe.eth/proposal/0x1e255e7a628a58fc0c46b914eb0efde9fd9384abcb9689d1426c28c0fb90c1e4"
+    },
+    {
+      "id": "0xd6a011f9b3dbd7021519a1dea2984f841e61da6a52476a3ca75fb7f872497015",
+      "title": "Decentralized and Trustless Blockchain Voting Framework",
+      "space_id": "lithodao.eth",
+      "space_name": "Litho Dao",
+      "state": "active",
+      "start": 1769105081,
+      "end": 1800641076,
+      "scores_total": 2006627.3639850833,
+      "votes": 2,
+      "choices": [
+        "Approve",
+        "Reject",
+        "Abstain",
+        "No with veto"
+      ],
+      "scores": [
+        2005876.0239008465,
+        0,
+        0,
+        751.3400842367249
+      ],
+      "link": "https://snapshot.org/#/lithodao.eth/proposal/0xd6a011f9b3dbd7021519a1dea2984f841e61da6a52476a3ca75fb7f872497015"
+    },
+    {
+      "id": "0x921dd079bae77bf1e4fbaf028fc59d3850ae3558dc0bc559e6967538aec5391b",
+      "title": "MIP #104 - Determine Magpie’s Stance on Penpie’s PIP #29",
+      "space_id": "magpiexyz.eth",
+      "space_name": "Magpie",
+      "state": "active",
+      "start": 1798143300,
+      "end": 1798488900,
+      "scores_total": 1396134.0927464294,
+      "votes": 5,
+      "choices": [
+        "For",
+        "Against",
+        "Abstain"
+      ],
+      "scores": [
+        1396134.0927464294,
+        0,
+        0
+      ],
+      "link": "https://snapshot.org/#/magpiexyz.eth/proposal/0x921dd079bae77bf1e4fbaf028fc59d3850ae3558dc0bc559e6967538aec5391b"
+    },
+    {
+      "id": "0x7701e335d27abe9af3064d867fd4d98b72703d2efdb6fb8bcccc68d3a43b6534",
+      "title": "[DIP-62] ETH Network Fee Recalculation, Deviation Check Revision, and Fixed SSV Network Fee",
+      "space_id": "mainnet.ssvnetwork.eth",
+      "space_name": "ssv.network",
+      "state": "active",
+      "start": 1797937500,
+      "end": 1798542300,
+      "scores_total": 273849.7147134892,
+      "votes": 11,
+      "choices": [
+        "For",
+        "Against",
+        "Abstain"
+      ],
+      "scores": [
+        273849.7147134892,
+        0,
+        0
+      ],
+      "link": "https://snapshot.org/#/mainnet.ssvnetwork.eth/proposal/0x7701e335d27abe9af3064d867fd4d98b72703d2efdb6fb8bcccc68d3a43b6534"
+    },
+    {
+      "id": "0xcdd1a60b39aafe83568180ae41a9983a0b0db1e595baab88f1ba080581f3b111",
+      "title": "[FIP-31] Changing the veFXN profit share from 75% to 50%",
+      "space_id": "fxn.eth",
+      "space_name": "f(x) Protocol",
+      "state": "active",
+      "start": 1797868593,
+      "end": 1798473300,
+      "scores_total": 212515.26195588658,
+      "votes": 4,
+      "choices": [
+        "Yap",
+        "Nay"
+      ],
+      "scores": [
+        211586.67033230147,
+        928.5916235851048
+      ],
+      "link": "https://snapshot.org/#/fxn.eth/proposal/0xcdd1a60b39aafe83568180ae41a9983a0b0db1e595baab88f1ba080581f3b111"
+    },
+    {
+      "id": "0x3521f019f247ce4c12dbbc70cbe1a5cd468055b02f05d9ca352996984b7c7154",
+      "title": "HAIR-to-Hair Inc. equity conversion",
+      "space_id": "hairdao.eth",
+      "space_name": "HairDAO",
+      "state": "active",
+      "start": 1798130700,
+      "end": 1798389900,
+      "scores_total": 86473.02487785713,
+      "votes": 9,
+      "choices": [
+        "For",
+        "Against",
+        "Abstain"
+      ],
+      "scores": [
+        0,
+        0,
+        0
+      ],
+      "link": "https://snapshot.org/#/hairdao.eth/proposal/0x3521f019f247ce4c12dbbc70cbe1a5cd468055b02f05d9ca352996984b7c7154"
+    },
+    {
+      "id": "0x5362466a0a13b51db94a81e422702541707bb6908c0ca6012ab1301de1c8b29b",
+      "title": "Proposal: Attempt to sell tNRG (HDRN) shares now or hold through the Nasdaq delisting assessment period",
+      "space_id": "common-wealth.eth",
+      "space_name": "WLTH",
+      "state": "active",
+      "start": 1797848849,
+      "end": 1798540049,
+      "scores_total": 43972.972223000004,
+      "votes": 39,
+      "choices": [
+        "Attempt sale",
+        "Hold position"
+      ],
+      "scores": [
+        0,
+        0
+      ],
+      "link": "https://snapshot.org/#/common-wealth.eth/proposal/0x5362466a0a13b51db94a81e422702541707bb6908c0ca6012ab1301de1c8b29b"
+    },
+    {
+      "id": "0x2c66f0db05a521655d5205a2ff0e3b7f448df74f81d1f59ca7aaa175cbb91032",
+      "title": "PIP #29 – Extending the Deadlines for Implementing PIP #28",
+      "space_id": "penpiexyz.eth",
+      "space_name": "Penpie",
+      "state": "active",
+      "start": 1798127100,
+      "end": 1798559100,
+      "scores_total": 30093.454310745892,
+      "votes": 8,
+      "choices": [
+        "For",
+        "Against",
+        "Abstain"
+      ],
+      "scores": [
+        30093.454310745892,
+        0,
+        0
+      ],
+      "link": "https://snapshot.org/#/penpiexyz.eth/proposal/0x2c66f0db05a521655d5205a2ff0e3b7f448df74f81d1f59ca7aaa175cbb91032"
+    },
+    {
+      "id": "0x25eaec75ee87826e40bd6318be9f1082c16f0d34f3d80162fe6096206a273074",
+      "title": "Transparent and Tamper Proof Digital Voting Platform",
+      "space_id": "lithodao.eth",
+      "space_name": "Litho Dao",
+      "state": "active",
+      "start": 1769229962,
+      "end": 1800765957,
+      "scores_total": 20851.340084236726,
+      "votes": 2,
+      "choices": [
+        "Approve",
+        "Reject",
+        "Abstain",
+        "No with veto"
+      ],
+      "scores": [
+        0,
+        20851.340084236726,
+        0,
+        0
+      ],
+      "link": "https://snapshot.org/#/lithodao.eth/proposal/0x25eaec75ee87826e40bd6318be9f1082c16f0d34f3d80162fe6096206a273074"
+    },
+    {
+      "id": "0xeefda5d0ab0da5f4f34574c53774f14790c57f58dbd2b98641688b35213563e8",
+      "title": "你是GG还是M'M",
+      "space_id": "20244202.eth",
+      "space_name": "兔子洞投票，长期有效",
+      "state": "active",
+      "start": 1660723763,
+      "end": 1801360800,
+      "scores_total": 14521,
+      "votes": 14521,
+      "choices": [
+        "GG",
+        "MM",
+        "不清楚"
+      ],
+      "scores": [
+        8552,
+        4405,
+        1564
+      ],
+      "link": "https://snapshot.org/#/20244202.eth/proposal/0xeefda5d0ab0da5f4f34574c53774f14790c57f58dbd2b98641688b35213563e8"
+    },
+    {
+      "id": "0xb32fbed5eefbbd3a95ff75f80544470689a8d30776ec205323311cc6181973b6",
+      "title": "[TEST] Simulation de vote — Entraînement à l’utilisation de Snapshot",
+      "space_id": "omega.csm.eth",
+      "space_name": "CSM Omega",
+      "state": "active",
+      "start": 1763766000,
+      "end": 1798757940,
+      "scores_total": 12052.542106794,
+      "votes": 6,
+      "choices": [
+        "Oui, c'est facile",
+        "Non, c'est compliqué"
+      ],
+      "scores": [
+        12052.542106794,
+        0
+      ],
+      "link": "https://snapshot.org/#/omega.csm.eth/proposal/0xb32fbed5eefbbd3a95ff75f80544470689a8d30776ec205323311cc6181973b6"
+    },
+    {
+      "id": "0x3677a8e08da2e02d30ef04a85085991ef6d8fd676516a2a0214bb57da7bbd083",
+      "title": "[TEST] Simulation de vote — Entraînement à l’utilisation de Snapshot",
+      "space_id": "alpha.csm.eth",
+      "space_name": "CSM Alpha",
+      "state": "active",
+      "start": 1763766000,
+      "end": 1798757940,
+      "scores_total": 7859.36658824,
+      "votes": 8,
+      "choices": [
+        "Oui, c'est facile",
+        "Non, c'est compliqué"
+      ],
+      "scores": [
+        7859.36658824,
+        0
+      ],
+      "link": "https://snapshot.org/#/alpha.csm.eth/proposal/0x3677a8e08da2e02d30ef04a85085991ef6d8fd676516a2a0214bb57da7bbd083"
+    },
+    {
+      "id": "0x411dc52a12a3eadc7cf3df3126791acc6d5fbab2ef53f9f491b8779ba49a000a",
+      "title": "[TEST] Simulation de vote — Entraînement à l’utilisation de Snapshot",
+      "space_id": "beta.csm.eth",
+      "space_name": "CSM Beta",
+      "state": "active",
+      "start": 1763766000,
+      "end": 1798757940,
+      "scores_total": 5557.165865636,
+      "votes": 3,
+      "choices": [
+        "Oui, c'est facile",
+        "Non, c'est compliqué"
+      ],
+      "scores": [
+        5557.165865636,
+        0
+      ],
+      "link": "https://snapshot.org/#/beta.csm.eth/proposal/0x411dc52a12a3eadc7cf3df3126791acc6d5fbab2ef53f9f491b8779ba49a000a"
+    },
+    {
+      "id": "0x6cfa514ba39bd837b571f9b60af81dcb2b646835a3af845bdae2cecbd77f0b41",
+      "title": "[TEST] Simulation de vote — Entraînement à l’utilisation de Snapshot",
+      "space_id": "delta.csm.eth",
+      "space_name": "CSM Delta",
+      "state": "active",
+      "start": 1763766000,
+      "end": 1798757940,
+      "scores_total": 3339.240149196,
+      "votes": 13,
+      "choices": [
+        "Oui, c'est facile",
+        "Non, c'est compliqué"
+      ],
+      "scores": [
+        3339.240149196,
+        0
+      ],
+      "link": "https://snapshot.org/#/delta.csm.eth/proposal/0x6cfa514ba39bd837b571f9b60af81dcb2b646835a3af845bdae2cecbd77f0b41"
+    },
+    {
+      "id": "0xa5efd157eb9c85a84fd75b791c0085200f6aa337885947f9671c0540df9bb9fb",
+      "title": "Blockchain Based Secure Voting System",
+      "space_id": "lithodao.eth",
+      "space_name": "Litho Dao",
+      "state": "active",
+      "start": 1769103671,
+      "end": 1800639666,
+      "scores_total": 851.3400842367249,
+      "votes": 2,
+      "choices": [
+        "Approve",
+        "Reject",
+        "Abstain",
+        "No with veto"
+      ],
+      "scores": [
+        851.3400842367249,
+        0,
+        0,
+        0
+      ],
+      "link": "https://snapshot.org/#/lithodao.eth/proposal/0xa5efd157eb9c85a84fd75b791c0085200f6aa337885947f9671c0540df9bb9fb"
+    },
+    {
+      "id": "0xd97c8713b5cef5ce7400adcc82cd17862a4885a1f67c217c6149f632f9cf4ee9",
+      "title": "赚到钱了吗？",
+      "space_id": "plutusclub.eth",
+      "space_name": "兔子洞投票-超长期",
+      "state": "active",
+      "start": 1660740565,
+      "end": 1801310400,
+      "scores_total": 314,
+      "votes": 314,
+      "choices": [
+        "Yeah",
+        "No"
+      ],
+      "scores": [
+        224,
+        90
+      ],
+      "link": "https://snapshot.org/#/plutusclub.eth/proposal/0xd97c8713b5cef5ce7400adcc82cd17862a4885a1f67c217c6149f632f9cf4ee9"
+    },
+    {
+      "id": "0x95e77afa41754cf6e8534fc3583a051c2d469e9715f0e7fb1397630a5c3a0666",
+      "title": "Investment fund",
+      "space_id": "unosick.eth",
+      "space_name": "DAO CROPP",
+      "state": "active",
+      "start": 1711723133,
+      "end": 1798731480,
+      "scores_total": 12,
+      "votes": 12,
+      "choices": [
+        "Yes",
+        "No"
+      ],
+      "scores": [
+        11,
+        1
+      ],
+      "link": "https://snapshot.org/#/unosick.eth/proposal/0x95e77afa41754cf6e8534fc3583a051c2d469e9715f0e7fb1397630a5c3a0666"
+    },
+    {
+      "id": "0x97ed43e8c56f69122d520cc7a0df5bed9ec401a8f51f5fbad6c7f5a649883493",
+      "title": "will ETH to zero this year?",
+      "space_id": "0xguo.eth",
+      "space_name": "0xguo",
+      "state": "active",
+      "start": 1656048236,
+      "end": 1801022400,
+      "scores_total": 6,
+      "votes": 6,
+      "choices": [
+        "yes ",
+        "no "
+      ],
+      "scores": [
+        3,
+        3
+      ],
+      "link": "https://snapshot.org/#/0xguo.eth/proposal/0x97ed43e8c56f69122d520cc7a0df5bed9ec401a8f51f5fbad6c7f5a649883493"
+    },
+    {
+      "id": "0x31d5a66c3ef3df3bba4eb1a820b76d20f023b8a3636c816d69bf39d4f8c326c0",
+      "title": "TIP: Capitalizing the Telcoin Association",
+      "space_id": "telcoinplatformcouncil.eth",
+      "space_name": "Telcoin Platform Council",
+      "state": "active",
+      "start": 1798080413,
+      "end": 1798512413,
+      "scores_total": 5,
+      "votes": 5,
+      "choices": [
+        "For",
+        "Against",
+        "Abstain"
+      ],
+      "scores": [
+        5,
+        0,
+        0
+      ],
+      "link": "https://snapshot.org/#/telcoinplatformcouncil.eth/proposal/0x31d5a66c3ef3df3bba4eb1a820b76d20f023b8a3636c816d69bf39d4f8c326c0"
+    }
+  ],
+  "collected_at": "2026-12-27T03:33:14+09:00",
+  "schema_version": "v0",
+  "diagnostics": {
+    "proposals": 25,
+    "used_prev_snapshot": false
+  }
+}

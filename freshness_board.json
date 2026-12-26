@@ -1,0 +1,839 @@
+{
+ "_meta": {
+  "generated_at": "2026-12-27T03:13:49.993616+09:00",
+  "count": 66,
+  "source": "freshness_sla 매니페스트 매시 능동검사 (실측 나이 vs SLA 임계)",
+  "note": "상태 = 마지막 갱신 시각 실측 비교 사실만. 주말·장 마감 무생산 구간은 유효 나이에서 제외하며 closed(휴장, 정상)로 표시. 수집 중단은 discontinued. 점수·예측 아님."
+ },
+ "summary": {
+  "fresh": 28,
+  "stale": 2,
+  "closed": 33,
+  "discontinued": 3,
+  "unmeasured": 1,
+  "p0": {
+   "total": 8,
+   "fresh": 2,
+   "closed": 6,
+   "active": 2,
+   "unmeasured": 0
+  },
+  "p1": {
+   "total": 22,
+   "fresh": 8,
+   "closed": 12,
+   "active": 8,
+   "unmeasured": 0
+  },
+  "p2": {
+   "total": 37,
+   "fresh": 18,
+   "closed": 15,
+   "active": 21,
+   "unmeasured": 1
+  }
+ },
+ "streams": [
+  {
+   "id": "ai_synthesis",
+   "label": "AI 종합 브리핑",
+   "criticality": "P0",
+   "schedule": "weekday",
+   "cadence": "매일 1회",
+   "age_eff_min": 0.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-26T14:50:37+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "crypto",
+   "label": "크립토 시세·파생",
+   "criticality": "P0",
+   "schedule": "always",
+   "cadence": "30분 목표",
+   "age_eff_min": 10.5,
+   "max_age_min": 90,
+   "last_ts": "2026-12-27T03:03:18+09:00",
+   "status": "fresh",
+   "group_counts": {
+    "members": 11,
+    "measured": 11,
+    "unmeasured": 0
+   }
+  },
+  {
+   "id": "dart_catalyst_alerts",
+   "label": "DART 공시 알림",
+   "criticality": "P0",
+   "schedule": "market_hours",
+   "cadence": "30분 증분",
+   "age_eff_min": 0.0,
+   "max_age_min": 120,
+   "last_ts": "2026-12-26T10:48:55+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "macro_snapshot",
+   "label": "매크로 스냅샷",
+   "criticality": "P0",
+   "schedule": "always",
+   "cadence": "1~2시간 주기",
+   "age_eff_min": 10.8,
+   "max_age_min": 360,
+   "last_ts": "2026-12-27T03:03:03+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "news_flash",
+   "label": "뉴스 플래시",
+   "criticality": "P0",
+   "schedule": "market_hours",
+   "cadence": "평일 15~30분",
+   "clock_kind": "source_query_attempt",
+   "all_records_revalidated": false,
+   "age_eff_min": 0.0,
+   "max_age_min": 90,
+   "last_ts": "2026-12-26T08:33:01.481865+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "nps_holdings",
+   "label": "국민연금 보유",
+   "criticality": "P0",
+   "schedule": "weekday",
+   "cadence": "평일 1회",
+   "age_eff_min": 0.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-26T14:50:42.611917+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "price_pulse",
+   "label": "실시간 가격 펄스",
+   "criticality": "P0",
+   "schedule": "market_hours",
+   "cadence": "장중 1분",
+   "age_eff_min": 0.0,
+   "max_age_min": 30,
+   "last_ts": "2026-12-26T05:07:14+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "stock_report_public",
+   "label": "KR 종목 리포트",
+   "criticality": "P0",
+   "schedule": "weekday",
+   "cadence": "매일 1회",
+   "age_eff_min": 0.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-26T14:50:35.426365+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "bonds_etfs",
+   "label": "채권·ETF 시장",
+   "criticality": "P1",
+   "schedule": "weekday",
+   "cadence": "평일 2회",
+   "age_eff_min": 743.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-25T11:36:59+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "daily_briefing",
+   "label": "데일리 브리핑",
+   "criticality": "P1",
+   "schedule": "always",
+   "cadence": "매일 1회",
+   "age_eff_min": 40.5,
+   "max_age_min": 2160,
+   "last_ts": "2026-12-27T02:33:22+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "dart_fundamentals_kr",
+   "label": "KR 재무 원장 (DART)",
+   "criticality": "P1",
+   "schedule": "weekly",
+   "cadence": "주 1회",
+   "age_eff_min": 8677.3,
+   "max_age_min": 11520,
+   "last_ts": "2026-12-21T02:36:34+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "dart_quarterly_snapshots",
+   "label": "KR 분기 스냅샷 원장",
+   "criticality": "P1",
+   "schedule": "weekly",
+   "cadence": "주 1회",
+   "age_eff_min": 8657.1,
+   "max_age_min": 11520,
+   "last_ts": "2026-12-21T02:56:42.838707+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "disclosure_forensics",
+   "label": "KR 공시 포렌식",
+   "criticality": "P1",
+   "schedule": "weekday",
+   "cadence": "평일 1회",
+   "age_eff_min": 0.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-26T14:51:06.798056+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "eps_estimates",
+   "label": "EPS 추정 스냅샷",
+   "criticality": "P1",
+   "schedule": "always",
+   "cadence": "매일 1회",
+   "age_eff_min": 956.9,
+   "max_age_min": 2160,
+   "last_ts": "2026-12-26T11:16:58+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "etf_flow",
+   "label": "ETF 자금 흐름",
+   "criticality": "P1",
+   "schedule": "weekday",
+   "cadence": "거래일 1회",
+   "age_eff_min": 0.0,
+   "max_age_min": 2880,
+   "last_ts": "2026-12-26T01:46:01+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "factor_ic_history",
+   "label": "팩터 IC 검증 트레일",
+   "criticality": "P1",
+   "schedule": "weekday",
+   "cadence": "매일 1회",
+   "age_eff_min": 0.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-26T10:50:50+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "insider_trades",
+   "label": "KR 내부자 거래",
+   "criticality": "P1",
+   "schedule": "weekday",
+   "cadence": "평일 1회",
+   "age_eff_min": 0.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-26T14:54:17.494455+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "kr_close_latest",
+   "label": "kr_close_latest",
+   "criticality": "P1",
+   "schedule": "weekday",
+   "age_eff_min": 2880.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-24T00:00:00+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "kr_forensics_public",
+   "label": "KR 재무 포렌식",
+   "criticality": "P1",
+   "schedule": "weekday",
+   "cadence": "평일 1회",
+   "age_eff_min": 0.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-26T14:51:07.523507+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "kr_index_daily",
+   "label": "KR 지수 일봉",
+   "criticality": "P1",
+   "schedule": "weekday",
+   "cadence": "평일 1회",
+   "age_eff_min": 2880.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-24T00:00:00+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "public_disclosure_feed",
+   "label": "KR 공시 피드",
+   "criticality": "P1",
+   "schedule": "weekday",
+   "cadence": "평일 1회",
+   "age_eff_min": 0.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-26T14:47:14.053310+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "report_summaries",
+   "label": "report_summaries",
+   "criticality": "P1",
+   "schedule": "weekday",
+   "status": "discontinued"
+  },
+  {
+   "id": "sec_8k_cache",
+   "label": "SEC 8-K 공시",
+   "criticality": "P1",
+   "schedule": "always",
+   "cadence": "매일 1회",
+   "age_eff_min": 1000.7,
+   "max_age_min": 2160,
+   "last_ts": "2026-12-26T10:33:07+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "stock_flow_5d",
+   "label": "KR 종목 5일 흐름",
+   "criticality": "P1",
+   "schedule": "weekday",
+   "cadence": "평일 1회",
+   "age_eff_min": 0.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-26T15:00:24.815945+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "universe_search",
+   "label": "종목 검색 인덱스",
+   "criticality": "P1",
+   "schedule": "weekday",
+   "cadence": "평일 1회",
+   "age_eff_min": 0.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-26T14:47:27.015481+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "us_analyst_consensus",
+   "label": "US 애널리스트 컨센서스",
+   "criticality": "P1",
+   "schedule": "weekly",
+   "cadence": "수집 중단 — 재배포 권리 검토 중",
+   "status": "discontinued"
+  },
+  {
+   "id": "us_financials",
+   "label": "US 재무 (SEC EDGAR)",
+   "criticality": "P1",
+   "schedule": "monthly",
+   "cadence": "월 1회",
+   "age_eff_min": 4778.4,
+   "max_age_min": 50400,
+   "last_ts": "2026-12-23T19:35:25+09:00",
+   "status": "fresh",
+   "group_counts": {
+    "members": 1,
+    "measured": 1,
+    "unmeasured": 0
+   }
+  },
+  {
+   "id": "us_insider_trades",
+   "label": "US 내부자 거래 (Form 4)",
+   "criticality": "P1",
+   "schedule": "always",
+   "cadence": "매일 1회",
+   "age_eff_min": 411.1,
+   "max_age_min": 2160,
+   "last_ts": "2026-12-26T20:22:43.650162+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "us_stock_report_public",
+   "label": "US 종목 리포트",
+   "criticality": "P1",
+   "schedule": "monthly",
+   "cadence": "월 1회",
+   "age_eff_min": 4778.3,
+   "max_age_min": 50400,
+   "last_ts": "2026-12-23T19:35:30.887661+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "validation_summary",
+   "label": "검증 진행 요약",
+   "criticality": "P1",
+   "schedule": "weekday",
+   "cadence": "평일 1회",
+   "age_eff_min": 0.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-26T15:23:47.850695+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "broker_guide",
+   "label": "증권사 가이드",
+   "criticality": "P2",
+   "schedule": "monthly",
+   "cadence": "월 1회",
+   "age_eff_min": 79836.5,
+   "max_age_min": 50400,
+   "last_ts": "2026-11-01T16:37:22.931169+09:00",
+   "status": "stale"
+  },
+  {
+   "id": "calendar_public",
+   "label": "일정 캘린더",
+   "criticality": "P2",
+   "schedule": "weekday",
+   "cadence": "평일 1회",
+   "age_eff_min": 1765.5,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-24T18:34:28.002967+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "commodity_exposure",
+   "label": "원자재 노출도",
+   "criticality": "P2",
+   "schedule": "weekday",
+   "cadence": "평일 1회",
+   "age_eff_min": 0.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-26T14:51:07.938521+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "cross_gics_kr",
+   "label": "KR 섹터 매핑",
+   "criticality": "P2",
+   "schedule": "weekday",
+   "cadence": "평일 1회",
+   "age_eff_min": 0.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-26T14:50:35.425830+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "cross_gics_us",
+   "label": "US 섹터 매핑",
+   "criticality": "P2",
+   "schedule": "always",
+   "cadence": "월 1회",
+   "age_eff_min": 4778.3,
+   "max_age_min": 50400,
+   "last_ts": "2026-12-23T19:35:29.703579+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "dart_quarterly_public",
+   "label": "KR 분기 추이",
+   "criticality": "P2",
+   "schedule": "weekly",
+   "cadence": "주 1회",
+   "age_eff_min": 8657.1,
+   "max_age_min": 11520,
+   "last_ts": "2026-12-21T02:56:46.004579+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "dividends_kr",
+   "label": "KR 배당 조회",
+   "criticality": "P2",
+   "schedule": "weekday",
+   "cadence": "매일 일부 종목 순환 확인",
+   "clock_kind": "bounded_source_query_attempt",
+   "all_records_revalidated": false,
+   "scope_counts": {
+    "selected": 200,
+    "attempted": 200,
+    "successful": 200,
+    "total": 1482,
+    "rotation_checked": 1200
+   },
+   "age_eff_min": 0.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-26T10:10:41+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "dividends_kr_ksd",
+   "label": "dividends_kr_ksd",
+   "criticality": "P2",
+   "schedule": "weekday",
+   "age_eff_min": 134.3,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-25T21:45:44.892086+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "entrance_map",
+   "label": "진입 지도",
+   "criticality": "P2",
+   "schedule": "weekday",
+   "cadence": "평일 1회",
+   "age_eff_min": 0.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-26T15:00:27.010091+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "equity_research",
+   "label": "산업 테마 리서치",
+   "criticality": "P2",
+   "schedule": "weekly",
+   "cadence": "주 1회",
+   "age_eff_min": 48539.5,
+   "max_age_min": 12960,
+   "last_ts": "2026-11-23T10:14:19+09:00",
+   "status": "stale"
+  },
+  {
+   "id": "hot_stock",
+   "label": "거래 집중 종목",
+   "criticality": "P2",
+   "schedule": "weekday",
+   "cadence": "평일 1회",
+   "age_eff_min": 2880.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-24T00:00:00+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "ipo_watch",
+   "label": "IPO 워치",
+   "criticality": "P2",
+   "schedule": "weekly",
+   "cadence": "주 1회",
+   "age_eff_min": 8141.2,
+   "max_age_min": 12960,
+   "last_ts": "2026-12-21T11:32:39.171992+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "kr_chart_daily",
+   "label": "kr_chart_daily",
+   "criticality": "P2",
+   "schedule": "weekday",
+   "age_eff_min": 2880.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-24T00:00:00+09:00",
+   "status": "closed",
+   "group_counts": {
+    "members": 40,
+    "measured": 40,
+    "unmeasured": 0
+   }
+  },
+  {
+   "id": "macro_themes",
+   "label": "매크로 테마 브리프",
+   "criticality": "P2",
+   "schedule": "weekly",
+   "cadence": "주 1회",
+   "age_eff_min": 8201.9,
+   "max_age_min": 12960,
+   "last_ts": "2026-12-21T10:31:55+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "market_warnings",
+   "label": "KRX 시장경보",
+   "criticality": "P2",
+   "schedule": "weekday",
+   "cadence": "매일 1회",
+   "age_eff_min": 0.0,
+   "max_age_min": 2880,
+   "last_ts": "2026-12-26T14:51:16.374460+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "new_listings",
+   "label": "신규 상장",
+   "criticality": "P2",
+   "schedule": "weekly",
+   "cadence": "주 1회",
+   "age_eff_min": 8173.4,
+   "max_age_min": 12960,
+   "last_ts": "2026-12-21T11:00:26+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "nps_employment",
+   "label": "국민연금 고용",
+   "criticality": "P2",
+   "schedule": "always",
+   "cadence": "월 1회",
+   "age_eff_min": 5275.3,
+   "max_age_min": 50400,
+   "last_ts": "2026-12-23T11:18:33+09:00",
+   "status": "fresh",
+   "content_status": "fresh",
+   "content_ts": "2026-11-30T23:59:00+09:00",
+   "content_age_min": 37634.8,
+   "max_content_age_min": 86400
+  },
+  {
+   "id": "nps_fund_returns",
+   "label": "국민연금 수익률",
+   "criticality": "P2",
+   "schedule": "always",
+   "cadence": "수집 중단 — 생산 경로 부재로 은퇴",
+   "status": "discontinued"
+  },
+  {
+   "id": "penny_watchlist",
+   "label": "저가주 워치리스트",
+   "criticality": "P2",
+   "schedule": "always",
+   "cadence": "매일 1회",
+   "age_eff_min": 1000.6,
+   "max_age_min": 2160,
+   "last_ts": "2026-12-26T10:33:13+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "perspective_maps",
+   "label": "관점 지도",
+   "criticality": "P2",
+   "schedule": "weekday",
+   "cadence": "평일 1회",
+   "age_eff_min": 0.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-26T15:00:30.822476+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "portfolio",
+   "label": "포트폴리오 원장",
+   "criticality": "P2",
+   "schedule": "always",
+   "cadence": "주 1회",
+   "age_eff_min": 999.1,
+   "max_age_min": 12960,
+   "last_ts": "2026-12-26T10:34:45+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "sector_overview",
+   "label": "섹터 개요",
+   "criticality": "P2",
+   "schedule": "weekday",
+   "cadence": "평일 1회",
+   "age_eff_min": 0.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-26T15:00:25.478909+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "securities_lending",
+   "label": "대차거래",
+   "criticality": "P2",
+   "schedule": "weekday",
+   "cadence": "평일 1회",
+   "age_eff_min": 2880.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-24T00:00:00+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "smallcap_corner_filters",
+   "label": "소형주 코너 필터",
+   "criticality": "P2",
+   "schedule": "always",
+   "cadence": "주 1회",
+   "age_eff_min": 8815.8,
+   "max_age_min": 12960,
+   "last_ts": "2026-12-21T00:17:59.435861+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "supply_demand",
+   "label": "투자자 수급",
+   "criticality": "P2",
+   "schedule": "weekday",
+   "cadence": "평일 1회",
+   "age_eff_min": 0.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-26T15:00:25.612983+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "trade_analysis",
+   "label": "거래 분석 원장",
+   "criticality": "P2",
+   "schedule": "weekday",
+   "cadence": "평일 1회",
+   "age_eff_min": 93.0,
+   "max_age_min": 5040,
+   "last_ts": "2026-12-25T22:27:01.676844+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "universe_search_kr",
+   "label": "KR 검색 인덱스",
+   "criticality": "P2",
+   "schedule": "weekday",
+   "cadence": "평일 1회",
+   "age_eff_min": 0.0,
+   "max_age_min": 4320,
+   "last_ts": "2026-12-26T14:47:22.532437+09:00",
+   "status": "closed"
+  },
+  {
+   "id": "us_disclosure_feed",
+   "label": "US 공시 피드",
+   "criticality": "P2",
+   "schedule": "always",
+   "cadence": "매일 1회",
+   "age_eff_min": 384.2,
+   "max_age_min": 2160,
+   "last_ts": "2026-12-26T20:49:35.844533+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "us_disclosure_forensics",
+   "label": "US 공시 포렌식",
+   "criticality": "P2",
+   "schedule": "always",
+   "cadence": "월 1회",
+   "age_eff_min": 384.2,
+   "max_age_min": 50400,
+   "last_ts": "2026-12-26T20:49:36.704049+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "us_etf",
+   "label": "US ETF",
+   "criticality": "P2",
+   "schedule": "always",
+   "cadence": "매일 1회",
+   "age_eff_min": 410.0,
+   "max_age_min": 2160,
+   "last_ts": "2026-12-26T20:23:47.818627+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "us_major_holdings",
+   "label": "US 대량보유 (13D/G)",
+   "criticality": "P2",
+   "schedule": "weekly",
+   "cadence": "주 3회",
+   "age_eff_min": 1783.0,
+   "max_age_min": 5760,
+   "last_ts": "2026-12-25T21:30:51.292751+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "us_quarterly_public",
+   "label": "US 분기 추이",
+   "criticality": "P2",
+   "schedule": "always",
+   "cadence": "월 1회",
+   "age_eff_min": 4778.3,
+   "max_age_min": 50400,
+   "last_ts": "2026-12-23T19:35:32.712506+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "us_short_interest",
+   "label": "US 공매도 잔고",
+   "criticality": "P2",
+   "schedule": "always",
+   "cadence": "매일 1회",
+   "age_eff_min": 411.1,
+   "max_age_min": 2160,
+   "last_ts": "2026-12-26T20:22:43.805691+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "us_smallcap_corner_filters",
+   "label": "US 소형주 필터",
+   "criticality": "P2",
+   "schedule": "always",
+   "cadence": "월 1회",
+   "age_eff_min": 29181.8,
+   "max_age_min": 50400,
+   "last_ts": "2026-12-06T20:52:02.174709+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "us_smallcap_report",
+   "label": "US 소형주 리포트",
+   "criticality": "P2",
+   "schedule": "monthly",
+   "cadence": "월 1회",
+   "age_eff_min": 29193.3,
+   "max_age_min": 50400,
+   "last_ts": "2026-12-06T20:40:31.809532+09:00",
+   "status": "fresh"
+  },
+  {
+   "id": "us_smart_money_13f",
+   "label": "US 스마트머니 (13F)",
+   "criticality": "P2",
+   "schedule": "monthly",
+   "cadence": "월 1회",
+   "age_eff_min": 15366.4,
+   "max_age_min": 50400,
+   "last_ts": "2026-12-16T11:07:28.959379+09:00",
+   "status": "fresh"
+  }
+ ],
+ "_skipped_count": 1,
+ "_skipped": [
+  {
+   "id": "logo_map",
+   "reason": "no_ts",
+   "measurement_reason": "source_access_stop"
+  }
+ ],
+ "_producer_evidence": {
+  "news_flash": {
+   "status": "bound_query_complete",
+   "completed_at": "2026-12-26T08:33:01.481865+09:00",
+   "clock_kind": "source_query_attempt",
+   "asset_binding": "verified_sha256",
+   "source_freshness_verified": false,
+   "all_records_revalidated": false,
+   "outcome": "complete",
+   "expected_feeds": 3,
+   "successful_feeds": 3,
+   "new_rows": 0
+  },
+  "dividends_kr": {
+   "status": "bound_query_complete",
+   "completed_at": "2026-12-26T10:10:41+09:00",
+   "clock_kind": "bounded_source_query_attempt",
+   "asset_binding": "verified_sha256",
+   "source_freshness_verified": false,
+   "all_records_revalidated": false,
+   "outcome": "complete",
+   "scope_counts": {
+    "selected": 200,
+    "attempted": 200,
+    "successful": 200,
+    "total": 1482,
+    "rotation_checked": 1200
+   },
+   "source_report_date_min": "2025-06-18",
+   "source_report_date_max": "2026-09-01",
+   "bounded_scope_completed": false
+  },
+  "logo_map": {
+   "status": "bound_query_incomplete",
+   "clock_kind": "bounded_logo_url_query",
+   "asset_binding": "verified_sha256",
+   "source_freshness_verified": false,
+   "all_records_revalidated": false,
+   "outcome": "source_blocked",
+   "scope_counts": {
+    "selected": 16,
+    "attempted": 12,
+    "passed": 10,
+    "failed": 2,
+    "unattempted": 4,
+    "total": 9361
+   },
+   "quality_reason": "source_access_stop"
+  }
+ }
+}
